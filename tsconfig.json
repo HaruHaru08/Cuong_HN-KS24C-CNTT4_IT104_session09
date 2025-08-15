@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "module": "commonjs",
+    "target": "es2016",
+    "lib": ["es6","DOM"],
+    "types": [],
+  },
+  "include":["./src/**/*.ts"],
+}
